@@ -121,13 +121,13 @@ The following visualizations were created:
 
 ---
 
-## 📌 Conclusion
+## Conclusion
 
 The exploratory analysis provides meaningful insights into customer riding behavior and operational trends. The findings can help improve bike allocation, optimize station management, and support data-driven decision-making for the Ford GoBike Bike Sharing System.
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 **Lokesh Rawal**
 
